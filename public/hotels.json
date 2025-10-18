@@ -1,0 +1,1072 @@
+[
+    {
+        "_id": "68699b1b3bac13d6897d3d91",
+        "hotel_id": "AUS001",
+        "hotel_name": "Shangri-La Sydney",
+        "location": {
+            "city": "Sydney",
+            "country": "Australia",
+            "attraction_nearby": "Sydney Opera House, Sydney Harbour Bridge",
+            "latitude": -33.860167,
+            "longitude": 151.205797
+        },
+        "description": "Perched majestically above Sydney Harbour, the Shangri-La Sydney offers unparalleled panoramic views of the iconic Opera House and Harbour Bridge. Indulge in luxurious comfort, exquisite dining, and world-class service, making every moment of your stay truly unforgettable. Experience the heart of Sydney from an unrivaled vantage point.",
+        "hotel_photos": [
+            "https://i.ibb.co/GfLrHQ9D/Shangri-Sydney.png",
+            "https://example.com/shangrila-sydney-lobby.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "Deluxe City View Room",
+                "price_per_night_aud": 450,
+                "amenities": [
+                    "King Bed",
+                    "City Views",
+                    "Ensuite Bathroom",
+                    "Free Wi-Fi"
+                ],
+                "available_count": 50,
+                "room_photos": [
+                    "https://example.com/shangrila-sydney-deluxe-city-view-1.jpg",
+                    "https://example.com/shangrila-sydney-deluxe-city-view-2.jpg"
+                ]
+            },
+            {
+                "type": "Executive Harbour View Room",
+                "price_per_night_aud": 680,
+                "amenities": [
+                    "King Bed",
+                    "Harbour Views",
+                    "Executive Lounge Access",
+                    "Ensuite Bathroom",
+                    "Free Wi-Fi"
+                ],
+                "available_count": 30,
+                "room_photos": [
+                    "https://example.com/shangrila-sydney-exec-harbour-view-1.jpg",
+                    "https://example.com/shangrila-sydney-exec-harbour-view-2.jpg",
+                    "https://example.com/shangrila-sydney-exec-harbour-view-bathroom.jpg"
+                ]
+            }
+        ],
+        "star_rating": 5,
+        "currency": "AUD",
+        "total_ratings": 4500,
+        "total_rooms": 80
+    },
+    {
+        "_id": "68699b1b3bac13d6897d3d9a",
+        "hotel_id": "AUS004",
+        "hotel_name": "Pullman Port Douglas Sea Temple Resort & Spa",
+        "location": {
+            "city": "Port Douglas",
+            "country": "Australia",
+            "attraction_nearby": "Great Barrier Reef, Daintree Rainforest",
+            "latitude": -16.495092,
+            "longitude": 145.452668
+        },
+        "description": "Immerse yourself in tropical luxury at the Pullman Port Douglas Sea Temple Resort & Spa. This stunning resort, set amidst lush gardens and a spectacular lagoon pool, is your gateway to two World Heritage-listed sites: the Great Barrier Reef and the Daintree Rainforest. Relax, rejuvenate, and explore the wonders of Far North Queensland.",
+        "hotel_photos": [
+            "https://example.com/pullman-pd-pool.jpg",
+            "https://example.com/pullman-pd-spa-entrance.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "Studio Apartment",
+                "price_per_night_aud": 220,
+                "amenities": [
+                    "King Bed",
+                    "Kitchenette",
+                    "Balcony",
+                    "Pool Access"
+                ],
+                "available_count": 35,
+                "room_photos": [
+                    "https://example.com/pullman-pd-studio-1.jpg",
+                    "https://example.com/pullman-pd-studio-kitchenette.jpg"
+                ]
+            },
+            {
+                "type": "Two Bedroom Apartment",
+                "price_per_night_aud": 400,
+                "amenities": [
+                    "King Bed",
+                    "Twin Beds",
+                    "Full Kitchen",
+                    "Living Area",
+                    "Balcony"
+                ],
+                "available_count": 20,
+                "room_photos": [
+                    "https://example.com/pullman-pd-two-bed-apt-living.jpg",
+                    "https://example.com/pullman-pd-two-bed-apt-bedroom.jpg",
+                    "https://example.com/pullman-pd-two-bed-apt-balcony.jpg"
+                ]
+            }
+        ],
+        "star_rating": 5,
+        "currency": "AUD",
+        "total_ratings": 1850,
+        "total_rooms": 55
+    },
+    {
+        "_id": "68699b1b3bac13d6897d3d99",
+        "hotel_id": "THA003",
+        "hotel_name": "Centara Grand Beach Resort Samui",
+        "location": {
+            "city": "Koh Samui",
+            "country": "Thailand",
+            "attraction_nearby": "Chaweng Beach, Wat Plai Laem",
+            "latitude": 9.539659,
+            "longitude": 100.061795
+        },
+        "description": "Nestled on the pristine sands of Chaweng Beach, Centara Grand Beach Resort Samui is a magnificent five-star haven combining classic colonial style with contemporary luxury. Surrounded by lush gardens and a stunning beachfront, it offers an idyllic escape with superb dining, an award-winning spa, and endless activities for an unforgettable island retreat.",
+        "hotel_photos": [
+            "https://example.com/centara-samui-beach.jpg",
+            "https://example.com/centara-samui-resort-view.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "Deluxe Ocean Facing",
+                "price_per_night_aud": 180,
+                "amenities": [
+                    "King Bed",
+                    "Ocean View",
+                    "Balcony",
+                    "Resort Facilities Access"
+                ],
+                "available_count": 70,
+                "room_photos": [
+                    "https://example.com/centara-samui-deluxe-ocean-facing-1.jpg",
+                    "https://example.com/centara-samui-deluxe-ocean-facing-view.jpg"
+                ]
+            },
+            {
+                "type": "Pool Villa",
+                "price_per_night_aud": 360,
+                "amenities": [
+                    "Private Pool",
+                    "Spacious Living",
+                    "Outdoor Shower",
+                    "Personalized Service"
+                ],
+                "available_count": 30,
+                "room_photos": [
+                    "https://example.com/centara-samui-pool-villa-pool.jpg",
+                    "https://example.com/centara-samui-pool-villa-interior.jpg",
+                    "https://example.com/centara-samui-pool-villa-exterior.jpg"
+                ]
+            }
+        ],
+        "star_rating": 5,
+        "currency": "AUD",
+        "total_ratings": 2800,
+        "total_rooms": 100
+    },
+    {
+        "_id": "68699b1b3bac13d6897d3d98",
+        "hotel_id": "FJI003",
+        "hotel_name": "Hilton Fiji Beach Resort & Spa",
+        "location": {
+            "city": "Nadi",
+            "country": "Fiji",
+            "attraction_nearby": "Denarau Island, Sabeto Hot Springs",
+            "latitude": -17.765611,
+            "longitude": 177.388753
+        },
+        "description": "Indulge in an idyllic beachfront escape at the Hilton Fiji Beach Resort & Spa, renowned for its pristine white sands and stunning ocean views. With spacious apartments, a vast array of dining options, and multiple pools, it's the perfect setting for relaxation or adventure. Explore nearby Denarau Island or simply unwind in paradise.",
+        "hotel_photos": [
+            "https://example.com/hilton-fiji-beach-pool.jpg",
+            "https://example.com/hilton-fiji-beach-sunset.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "Studio Beachfront",
+                "price_per_night_aud": 469,
+                "amenities": [
+                    "King Bed",
+                    "Beachfront Access",
+                    "Kitchenette",
+                    "Private Terrace"
+                ],
+                "available_count": 75,
+                "room_photos": [
+                    "https://example.com/hilton-fiji-studio-beachfront-1.jpg",
+                    "https://example.com/hilton-fiji-studio-beachfront-terrace.jpg"
+                ]
+            },
+            {
+                "type": "2 Bedroom Apartment Oceanfront",
+                "price_per_night_aud": 804,
+                "amenities": [
+                    "Two Bedrooms",
+                    "Oceanfront",
+                    "Full Kitchen",
+                    "Spacious Living Area"
+                ],
+                "available_count": 30,
+                "room_photos": [
+                    "https://example.com/hilton-fiji-2bed-apt-living.jpg",
+                    "https://example.com/hilton-fiji-2bed-apt-bedroom.jpg",
+                    "https://example.com/hilton-fiji-2bed-apt-view.jpg"
+                ]
+            }
+        ],
+        "star_rating": 5,
+        "currency": "AUD",
+        "total_ratings": 2500,
+        "total_rooms": 105
+    },
+    {
+        "_id": "68699b1b3bac13d6897d3d97",
+        "hotel_id": "FJI002",
+        "hotel_name": "OUTRIGGER Fiji Beach Resort",
+        "location": {
+            "city": "Sigatoka",
+            "country": "Fiji",
+            "attraction_nearby": "Coral Coast, Sigatoka Sand Dunes",
+            "latitude": -18.156637,
+            "longitude": 177.585501
+        },
+        "description": "Embrace authentic Fijian hospitality at the OUTRIGGER Fiji Beach Resort, situated along the stunning Coral Coast. With its traditional bure accommodations, world-class amenities, and the unique Talai butler service, this resort offers a truly immersive and luxurious island experience. Dive into a vibrant culture and breathtaking natural beauty.",
+        "hotel_photos": [
+            "https://example.com/outrigger-fiji-entrance.jpg",
+            "https://example.com/outrigger-fiji-beach.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "Resort View Room",
+                "price_per_night_aud": 368.5,
+                "amenities": [
+                    "King Bed",
+                    "Resort Views",
+                    "Balcony",
+                    "Kids Club Access"
+                ],
+                "available_count": 90,
+                "room_photos": [
+                    "https://example.com/outrigger-fiji-resort-view-room-1.jpg",
+                    "https://example.com/outrigger-fiji-resort-view-balcony.jpg"
+                ]
+            },
+            {
+                "type": "Ocean Breeze Bure",
+                "price_per_night_aud": 603,
+                "amenities": [
+                    "Traditional Fijian Bure",
+                    "Ocean Proximity",
+                    "Outdoor Shower",
+                    "Talai Butler Service"
+                ],
+                "available_count": 60,
+                "room_photos": [
+                    "https://example.com/outrigger-fiji-bure-exterior.jpg",
+                    "https://example.com/outrigger-fiji-bure-interior.jpg",
+                    "https://example.com/outrigger-fiji-bure-outdoor-shower.jpg"
+                ]
+            }
+        ],
+        "star_rating": 5,
+        "currency": "AUD",
+        "total_ratings": 3100,
+        "total_rooms": 150
+    },
+    {
+        "_id": "68699b1b3bac13d6897d3d96",
+        "hotel_id": "NZL002",
+        "hotel_name": "SO/ Auckland",
+        "location": {
+            "city": "Auckland",
+            "country": "New Zealand",
+            "attraction_nearby": "Sky Tower, Auckland Harbour",
+            "latitude": -36.845899,
+            "longitude": 174.767576
+        },
+        "description": "Experience urban chic at SO/ Auckland, a design-led hotel that pushes boundaries with its bold style and vibrant atmosphere. Located in the heart of Auckland, it offers stunning views of the city and harbour. Indulge in avant-garde interiors, a rooftop bar, and exceptional service for a truly unique stay in New Zealand's largest city.",
+        "hotel_photos": [
+            "https://example.com/so-auckland-exterior.jpg",
+            "https://example.com/so-auckland-lobby-bar.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "SO Urban Room",
+                "price_per_night_aud": 322,
+                "amenities": [
+                    "King Bed",
+                    "City Views",
+                    "Modern Design",
+                    "Access to Spa"
+                ],
+                "available_count": 45,
+                "room_photos": [
+                    "https://example.com/so-auckland-urban-room-1.jpg",
+                    "https://example.com/so-auckland-urban-room-design.jpg"
+                ]
+            },
+            {
+                "type": "SO Lofty Suite",
+                "price_per_night_aud": 552,
+                "amenities": [
+                    "King Bed",
+                    "Harbour Views",
+                    "Freestanding Bathtub",
+                    "Premium Amenities"
+                ],
+                "available_count": 15,
+                "room_photos": [
+                    "https://example.com/so-auckland-lofty-suite-1.jpg",
+                    "https://example.com/so-auckland-lofty-suite-bath.jpg",
+                    "https://example.com/so-auckland-lofty-suite-view.jpg"
+                ]
+            }
+        ],
+        "star_rating": 5,
+        "currency": "AUD",
+        "total_ratings": 1500,
+        "total_rooms": 60
+    },
+    {
+        "_id": "68699b1b3bac13d6897d3d95",
+        "hotel_id": "THA004",
+        "hotel_name": "Rayavadee, Krabi",
+        "location": {
+            "city": "Krabi",
+            "country": "Thailand",
+            "attraction_nearby": "Railay Beach, Phra Nang Cave",
+            "latitude": 8.016667,
+            "longitude": 98.833333
+        },
+        "description": "Accessible only by boat, Rayavadee is a breathtaking five-star resort nestled amidst dramatic limestone cliffs, lush jungle, and pristine beaches in Krabi. Offering luxurious pavilions and villas, world-class dining within a cave, and unparalleled natural beauty, it's an exclusive sanctuary for those seeking a truly unique and enchanting Thai escape.",
+        "hotel_photos": [
+            "https://example.com/rayavadee-krabi-beach.jpg",
+            "https://example.com/rayavadee-krabi-limestone.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "Deluxe Pavilion",
+                "price_per_night_aud": 600,
+                "amenities": [
+                    "Two-Story Pavilion",
+                    "King Bed",
+                    "Tropical Garden Views",
+                    "Luxury Bathroom"
+                ],
+                "available_count": 20,
+                "room_photos": [
+                    "https://example.com/rayavadee-deluxe-pavilion-1.jpg",
+                    "https://example.com/rayavadee-deluxe-pavilion-exterior.jpg"
+                ]
+            },
+            {
+                "type": "Hydro Pool Pavilion",
+                "price_per_night_aud": 800,
+                "amenities": [
+                    "Private Hydro Pool",
+                    "Outdoor Seating",
+                    "Spacious Living Area",
+                    "Rainforest Setting"
+                ],
+                "available_count": 10,
+                "room_photos": [
+                    "https://example.com/rayavadee-hydro-pool-pavilion-pool.jpg",
+                    "https://example.com/rayavadee-hydro-pool-pavilion-interior.jpg",
+                    "https://example.com/rayavadee-hydro-pool-pavilion-outdoor.jpg"
+                ]
+            }
+        ],
+        "star_rating": 5,
+        "currency": "AUD",
+        "total_ratings": 750,
+        "total_rooms": 30
+    },
+    {
+        "_id": "68699b1b3bac13d6897d3d94",
+        "hotel_id": "BAL001",
+        "hotel_name": "The Seminyak Beach Resort & Spa",
+        "location": {
+            "city": "Seminyak",
+            "country": "Indonesia (Bali)",
+            "attraction_nearby": "Seminyak Beach, Ku De Ta",
+            "latitude": -8.694602,
+            "longitude": 115.155702
+        },
+        "description": "Experience Bali's iconic charm at The Seminyak Beach Resort & Spa, a luxurious beachfront haven. With an infinity pool seemingly merging with the ocean and vibrant Seminyak just steps away, it offers an harmonious blend of tranquility and excitement. Discover world-class dining, stunning sunsets, and ultimate relaxation in this tropical paradise.",
+        "hotel_photos": [
+            "https://i.ibb.co/5XNk0FcW/The-Seminyak.png",
+            "https://example.com/seminyak-resort-beach-front.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "Garden View Room",
+                "price_per_night_aud": 375,
+                "amenities": [
+                    "King Bed",
+                    "Garden View",
+                    "Private Balcony",
+                    "Access to Infinity Pool"
+                ],
+                "available_count": 60,
+                "room_photos": [
+                    "https://example.com/seminyak-resort-garden-view-room-1.jpg",
+                    "https://example.com/seminyak-resort-garden-view-balcony.jpg"
+                ]
+            },
+            {
+                "type": "Ocean View Suite",
+                "price_per_night_aud": 600,
+                "amenities": [
+                    "Separate Living Area",
+                    "Ocean Views",
+                    "Luxury Bathroom",
+                    "Butler Service"
+                ],
+                "available_count": 30,
+                "room_photos": [
+                    "https://example.com/seminyak-resort-ocean-view-suite-living.jpg",
+                    "https://example.com/seminyak-resort-ocean-view-suite-bedroom.jpg",
+                    "https://example.com/seminyak-resort-ocean-view-suite-view.jpg"
+                ]
+            }
+        ],
+        "star_rating": 5,
+        "currency": "AUD",
+        "total_ratings": 3400,
+        "total_rooms": 90
+    },
+    {
+        "_id": "68699b1b3bac13d6897d3d93",
+        "hotel_id": "FJI001",
+        "hotel_name": "Sheraton Fiji Golf & Beach Resort",
+        "location": {
+            "city": "Denarau Island",
+            "country": "Fiji",
+            "attraction_nearby": "Port Denarau, Golf Course",
+            "latitude": -17.778841,
+            "longitude": 177.378909
+        },
+        "description": "Nestled on the golden sands of Denarau Island, the Sheraton Fiji Golf & Beach Resort is your ultimate tropical escape. Boasting direct beach access, multiple pools, and an 18-hole championship golf course, it offers endless recreation and relaxation. Perfect for families and couples seeking a vibrant and luxurious Fijian adventure.",
+        "hotel_photos": [
+            "https://example.com/sheraton-fiji-aerial.jpg",
+            "https://example.com/sheraton-fiji-pool-beach.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "Guest Room Garden View",
+                "price_per_night_aud": 402,
+                "amenities": [
+                    "King/Twin Beds",
+                    "Garden View",
+                    "Balcony/Patio",
+                    "Beach Access"
+                ],
+                "available_count": 80,
+                "room_photos": [
+                    "https://example.com/sheraton-fiji-garden-room-1.jpg",
+                    "https://example.com/sheraton-fiji-garden-room-balcony.jpg"
+                ]
+            },
+            {
+                "type": "Ocean Front Room",
+                "price_per_night_aud": 569.5,
+                "amenities": [
+                    "King Bed",
+                    "Ocean Views",
+                    "Direct Beach Access",
+                    "Lounge Access"
+                ],
+                "available_count": 50,
+                "room_photos": [
+                    "https://example.com/sheraton-fiji-ocean-front-1.jpg",
+                    "https://example.com/sheraton-fiji-ocean-front-view.jpg",
+                    "https://example.com/sheraton-fiji-ocean-front-bed.jpg"
+                ]
+            }
+        ],
+        "star_rating": 5,
+        "currency": "AUD",
+        "total_ratings": 2700,
+        "total_rooms": 130
+    },
+    {
+        "_id": "68699b1b3bac13d6897d3d92",
+        "hotel_id": "BALI001",
+        "hotel_name": "The Wave Hotel Bali",
+        "location": {
+            "city": "Seminyak",
+            "country": "Indonesia",
+            "attraction_nearby": "Seminyak Beach, Double Six Beach, Petitenget Temple",
+            "latitude": -8.675037,
+            "longitude": 115.152865
+        },
+        "description": "Experience modern luxury and vibrant energy at The Wave Hotel Bali, located just steps from Seminyak's famous beaches and nightlife. Featuring stunning architectural design inspired by the ocean, contemporary rooms, and a breathtaking infinity pool.",
+        "hotel_photos": [
+            "https://example.com/thewavehotel/exterior.jpg",
+            "https://example.com/thewavehotel/lobby.jpg",
+            "https://example.com/thewavehotel/pool_infinity.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "Deluxe Wave Room",
+                "price_per_night_idr": 1800000,
+                "amenities": [
+                    "King Bed",
+                    "Balcony",
+                    "Rain Shower",
+                    "Smart TV",
+                    "Free Wi-Fi"
+                ],
+                "available_count": 25,
+                "room_photos": [
+                    "https://example.com/thewavehotel/deluxe_room_1.jpg",
+                    "https://example.com/thewavehotel/deluxe_room_bathroom.jpg"
+                ]
+            },
+            {
+                "type": "Ocean View Suite",
+                "price_per_night_idr": 3500000,
+                "amenities": [
+                    "King Bed",
+                    "Separate Living Area",
+                    "Ocean View Balcony",
+                    "Bathtub",
+                    "Espresso Machine",
+                    "Free Wi-Fi"
+                ],
+                "available_count": 10,
+                "room_photos": [
+                    "https://example.com/thewavehotel/ocean_suite_1.jpg",
+                    "https://example.com/thewavehotel/ocean_suite_living.jpg"
+                ]
+            }
+        ],
+        "star_rating": 4.5,
+        "currency": "IDR",
+        "total_ratings": 980,
+        "total_rooms": 35
+    },
+    {
+        "_id": "68699b1b3bac13d6897d3d87",
+        "hotel_id": "BAL002",
+        "hotel_name": "Mulia Resort & Villas Nusa Dua",
+        "location": {
+            "city": "Nusa Dua",
+            "country": "Indonesia (Bali)",
+            "attraction_nearby": "Nusa Dua Beach, Waterblow",
+            "latitude": -8.805561,
+            "longitude": 115.234389
+        },
+        "description": "Indulge in unparalleled grandeur at Mulia Resort & Villas Nusa Dua, a magnificent beachfront oasis on Bali's pristine southern coast. Featuring stunning pools, diverse dining, and luxurious accommodations from elegant rooms to private villas with personal pools, it offers a truly extravagant retreat. Perfect for discerning travelers seeking an opulent Balinese experience.",
+        "hotel_photos": [
+            "https://i.ibb.co/tPqDzbY3/Mulia-Bali.png",
+            "https://example.com/mulia-resort-beach-front.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "Garden View Room",
+                "price_per_night_aud": 420,
+                "amenities": [
+                    "King Bed",
+                    "Garden View",
+                    "Balcony",
+                    "Multiple Pools Access"
+                ],
+                "available_count": 100,
+                "room_photos": [
+                    "https://example.com/mulia-resort-garden-view-room-1.jpg",
+                    "https://example.com/mulia-resort-garden-view-balcony.jpg"
+                ]
+            },
+            {
+                "type": "One Bedroom Villa with Private Pool",
+                "price_per_night_aud": 1050,
+                "amenities": [
+                    "Private Pool",
+                    "Living Area",
+                    "Outdoor Shower",
+                    "Dedicated Butler"
+                ],
+                "available_count": 40,
+                "room_photos": [
+                    "https://example.com/mulia-resort-villa-pool.jpg",
+                    "https://example.com/mulia-resort-villa-interior.jpg",
+                    "https://example.com/mulia-resort-villa-outdoor.jpg"
+                ]
+            }
+        ],
+        "star_rating": 5,
+        "currency": "AUD",
+        "total_ratings": 4100,
+        "total_rooms": 140
+    },
+    {
+        "_id": "68699b1b3bac13d6897d3d90",
+        "hotel_id": "BAL003",
+        "hotel_name": "Kakul Villas & Suites Ubud",
+        "location": {
+            "city": "Ubud",
+            "country": "Indonesia (Bali)",
+            "attraction_nearby": "Ubud Monkey Forest, Tegallalang Rice Terraces",
+            "latitude": -8.498877,
+            "longitude": 115.262529
+        },
+        "description": "Nestled amidst Ubud's tranquil rice paddies and lush greenery, Kakul Villas & Suites offers a serene escape into Bali's spiritual heartland. Experience authentic Balinese charm with comfortable accommodations, including private pool villas. Ideal for those seeking cultural immersion and peaceful relaxation away from the bustling crowds.",
+        "hotel_photos": [
+            "https://example.com/kakul-villas-ubud-exterior.jpg",
+            "https://example.com/kakul-villas-ubud-garden.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "Deluxe Room",
+                "price_per_night_aud": 180,
+                "amenities": [
+                    "Queen Bed",
+                    "Garden View",
+                    "Balcony",
+                    "Free Breakfast"
+                ],
+                "available_count": 25,
+                "room_photos": [
+                    "https://example.com/kakul-villas-deluxe-room-1.jpg",
+                    "https://example.com/kakul-villas-deluxe-room-balcony.jpg"
+                ]
+            },
+            {
+                "type": "One Bedroom Pool Villa",
+                "price_per_night_aud": 420,
+                "amenities": [
+                    "Private Pool",
+                    "King Bed",
+                    "Living Area",
+                    "Kitchenette"
+                ],
+                "available_count": 15,
+                "room_photos": [
+                    "https://example.com/kakul-villas-pool-villa-pool.jpg",
+                    "https://example.com/kakul-villas-pool-villa-interior.jpg",
+                    "https://example.com/kakul-villas-pool-villa-kitchen.jpg"
+                ]
+            }
+        ],
+        "star_rating": 4,
+        "currency": "AUD",
+        "total_ratings": 1100,
+        "total_rooms": 40
+    },
+    {
+        "_id": "68699b1b3bac13d6897d3d8f",
+        "hotel_id": "AUS002",
+        "hotel_name": "The Langham, Melbourne",
+        "location": {
+            "city": "Melbourne",
+            "country": "Australia",
+            "attraction_nearby": "Southbank, Arts Centre Melbourne",
+            "latitude": -37.820875,
+            "longitude": 144.966779
+        },
+        "description": "Discover timeless elegance and unparalleled service at The Langham, Melbourne, nestled on the picturesque Southbank. With breathtaking river or city views, a renowned indoor pool, and exquisite dining options, it's the perfect sanctuary for discerning travelers seeking sophisticated luxury in the heart of Melbourne's vibrant arts and culinary scene.",
+        "hotel_photos": [
+            "https://i.ibb.co/PvPnCBm1/Langmam-Melb.png",
+            "https://example.com/langham-melbourne-pool.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "Grand Room",
+                "price_per_night_aud": 380,
+                "amenities": [
+                    "King Bed",
+                    "City or River View",
+                    "Marble Bathroom",
+                    "Free Wi-Fi"
+                ],
+                "available_count": 60,
+                "room_photos": [
+                    "https://example.com/langham-melbourne-grand-room-1.jpg",
+                    "https://example.com/langham-melbourne-grand-room-bathroom.jpg"
+                ]
+            },
+            {
+                "type": "Executive Club River View",
+                "price_per_night_aud": 550,
+                "amenities": [
+                    "King Bed",
+                    "River View",
+                    "Executive Lounge Access",
+                    "Luxury Amenities",
+                    "Free Wi-Fi"
+                ],
+                "available_count": 40,
+                "room_photos": [
+                    "https://example.com/langham-melbourne-exec-club-river-view-1.jpg",
+                    "https://example.com/langham-melbourne-exec-club-river-view-lounge.jpg",
+                    "https://example.com/langham-melbourne-exec-club-river-view-bed.jpg"
+                ]
+            }
+        ],
+        "star_rating": 5,
+        "currency": "AUD",
+        "total_ratings": 3800,
+        "total_rooms": 100
+    },
+    {
+        "_id": "68699b1b3bac13d6897d3d8e",
+        "hotel_id": "THA001",
+        "hotel_name": "Shangri-La Hotel, Bangkok",
+        "location": {
+            "city": "Bangkok",
+            "country": "Thailand",
+            "attraction_nearby": "Chao Phraya River, Asiatique The Riverfront",
+            "latitude": 13.72295,
+            "longitude": 100.51347
+        },
+        "description": "Experience legendary Thai hospitality at the Shangri-La Hotel, Bangkok, a serene riverside retreat offering magnificent views of the Chao Phraya River. With lush gardens, diverse dining, and easy access to Bangkok's cultural landmarks and vibrant markets, this hotel promises a truly enchanting stay in the City of Angels.",
+        "hotel_photos": [
+            "https://i.ibb.co/v4w6b1Gn/shangri-Nankok.png",
+            "https://example.com/shangrila-bangkok-entrance.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "Deluxe Room",
+                "price_per_night_aud": 200,
+                "amenities": [
+                    "King/Twin Beds",
+                    "City View",
+                    "River View options",
+                    "Luxury Amenities"
+                ],
+                "available_count": 120,
+                "room_photos": [
+                    "https://example.com/shangrila-bangkok-deluxe-room-1.jpg",
+                    "https://example.com/shangrila-bangkok-deluxe-room-view.jpg"
+                ]
+            },
+            {
+                "type": "Krungthep Wing Deluxe",
+                "price_per_night_aud": 320,
+                "amenities": [
+                    "Exclusive Wing Access",
+                    "Private Pool",
+                    "River Views",
+                    "Personalized Service"
+                ],
+                "available_count": 60,
+                "room_photos": [
+                    "https://example.com/shangrila-bangkok-krungthep-wing-1.jpg",
+                    "https://example.com/shangrila-bangkok-krungthep-wing-pool.jpg",
+                    "https://example.com/shangrila-bangkok-krungthep-wing-bedroom.jpg"
+                ]
+            }
+        ],
+        "star_rating": 5,
+        "currency": "AUD",
+        "total_ratings": 5200,
+        "total_rooms": 180
+    },
+    {
+        "_id": "68699b1b3bac13d6897d3d8d",
+        "hotel_id": "NZL003",
+        "hotel_name": "The George Christchurch",
+        "location": {
+            "city": "Christchurch",
+            "country": "New Zealand",
+            "attraction_nearby": "Hagley Park, Christchurch Botanic Gardens",
+            "latitude": -43.530948,
+            "longitude": 172.622668
+        },
+        "description": "Experience an oasis of calm and luxury at The George Christchurch, an award-winning boutique hotel overlooking Hagley Park. Renowned for its impeccable service and elegant design, it offers a tranquil retreat just minutes from the city's vibrant center. Perfect for those seeking sophistication and serenity amidst Christchurch's natural beauty.",
+        "hotel_photos": [
+            "https://example.com/the-george-christchurch-exterior.jpg",
+            "https://example.com/the-george-christchurch-dining.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "Executive Room",
+                "price_per_night_aud": 276,
+                "amenities": [
+                    "King Bed",
+                    "Park Views",
+                    "Luxury Linen",
+                    "Complimentary Minibar"
+                ],
+                "available_count": 25,
+                "room_photos": [
+                    "https://example.com/the-george-exec-room-1.jpg",
+                    "https://example.com/the-george-exec-room-park-view.jpg"
+                ]
+            },
+            {
+                "type": "Park Suite",
+                "price_per_night_aud": 460,
+                "amenities": [
+                    "Separate Lounge",
+                    "Two Bathrooms",
+                    "Hagley Park Views",
+                    "Personalized Service"
+                ],
+                "available_count": 10,
+                "room_photos": [
+                    "https://example.com/the-george-park-suite-living.jpg",
+                    "https://example.com/the-george-park-suite-bedroom.jpg",
+                    "https://example.com/the-george-park-suite-bathroom.jpg"
+                ]
+            }
+        ],
+        "star_rating": 5,
+        "currency": "AUD",
+        "total_ratings": 950,
+        "total_rooms": 35
+    },
+    {
+        "_id": "68699b1b3bac13d6897d3d8c",
+        "hotel_id": "AUS003",
+        "hotel_name": "InterContinental Sanctuary Cove Resort",
+        "location": {
+            "city": "Gold Coast",
+            "country": "Australia",
+            "attraction_nearby": "Theme Parks, Sanctuary Cove Marina",
+            "latitude": -27.876798,
+            "longitude": 153.374495
+        },
+        "description": "Escape to a tropical paradise at the InterContinental Sanctuary Cove Resort, an idyllic retreat on the Gold Coast. Boasting a magnificent one-acre beach lagoon pool and lush gardens, this resort offers a serene escape. Perfect for families and couples, it provides easy access to theme parks and the sophisticated Sanctuary Cove Marina.",
+        "hotel_photos": [
+            "https://example.com/intercontinental-sc-resort-aerial.jpg",
+            "https://example.com/intercontinental-sc-resort-lagoon.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "Resort Room",
+                "price_per_night_aud": 280,
+                "amenities": [
+                    "King/Twin Beds",
+                    "Garden View",
+                    "Balcony",
+                    "Free Wi-Fi"
+                ],
+                "available_count": 70,
+                "room_photos": [
+                    "https://example.com/intercontinental-sc-resort-room-1.jpg",
+                    "https://example.com/intercontinental-sc-resort-room-balcony.jpg"
+                ]
+            },
+            {
+                "type": "Lagoon View Room",
+                "price_per_night_aud": 350,
+                "amenities": [
+                    "King Bed",
+                    "Lagoon Pool View",
+                    "Balcony",
+                    "Free Wi-Fi"
+                ],
+                "available_count": 45,
+                "room_photos": [
+                    "https://example.com/intercontinental-sc-resort-lagoon-view-1.jpg",
+                    "https://example.com/intercontinental-sc-resort-lagoon-view-2.jpg",
+                    "https://example.com/intercontinental-sc-resort-lagoon-view-balcony.jpg"
+                ]
+            }
+        ],
+        "star_rating": 5,
+        "currency": "AUD",
+        "total_ratings": 2100,
+        "total_rooms": 115
+    },
+    {
+        "_id": "68699b1b3bac13d6897d3d8b",
+        "hotel_id": "AUS005",
+        "hotel_name": "Crown Towers Perth",
+        "location": {
+            "city": "Perth",
+            "country": "Australia",
+            "attraction_nearby": "Optus Stadium, Swan River",
+            "latitude": -31.957799,
+            "longitude": 115.89422
+        },
+        "description": "Experience unparalleled luxury and sophistication at Crown Towers Perth, offering breathtaking views of the city skyline or the serene Swan River. With opulent rooms, world-class dining, and an expansive pool area, this hotel redefines indulgence. Perfectly positioned for exploring Perth's attractions, including Optus Stadium and riverside activities.",
+        "hotel_photos": [
+            "https://example.com/crown-towers-perth-exterior.jpg",
+            "https://example.com/crown-towers-perth-atrium.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "Deluxe Room",
+                "price_per_night_aud": 390,
+                "amenities": [
+                    "King Bed",
+                    "City/Riverside Views",
+                    "Marble Bathroom",
+                    "Smart TV"
+                ],
+                "available_count": 80,
+                "room_photos": [
+                    "https://example.com/crown-towers-perth-deluxe-room-1.jpg",
+                    "https://example.com/crown-towers-perth-deluxe-room-view.jpg"
+                ]
+            },
+            {
+                "type": "Premier Suite",
+                "price_per_night_aud": 700,
+                "amenities": [
+                    "Separate Living Area",
+                    "King Bed",
+                    "Panoramic Views",
+                    "Luxury Amenities"
+                ],
+                "available_count": 25,
+                "room_photos": [
+                    "https://example.com/crown-towers-perth-premier-suite-living.jpg",
+                    "https://example.com/crown-towers-perth-premier-suite-bedroom.jpg",
+                    "https://example.com/crown-towers-perth-premier-suite-view.jpg"
+                ]
+            }
+        ],
+        "star_rating": 5,
+        "currency": "AUD",
+        "total_ratings": 2900,
+        "total_rooms": 105
+    },
+    {
+        "_id": "68699b1b3bac13d6897d3d8a",
+        "hotel_id": "NZL001",
+        "hotel_name": "Azur Luxury Lodge",
+        "location": {
+            "city": "Queenstown",
+            "country": "New Zealand",
+            "attraction_nearby": "Lake Wakatipu, The Remarkables",
+            "latitude": -45.029849,
+            "longitude": 168.650893
+        },
+        "description": "Perched high above Lake Wakatipu, Azur Luxury Lodge offers an exclusive escape with breathtaking panoramic views of Queenstown's majestic mountains and lake. Each private villa provides unparalleled luxury, including a fireplace and a spa bath with a view. Indulge in personalized service and a serene atmosphere, perfect for an unforgettable New Zealand adventure.",
+        "hotel_photos": [
+            "https://example.com/azur-lodge-exterior.jpg",
+            "https://example.com/azur-lodge-view.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "Lodge Villa",
+                "price_per_night_aud": 1104,
+                "amenities": [
+                    "Private Deck",
+                    "Lake & Mountain Views",
+                    "Fireplace",
+                    "Breakfast & Afternoon Tea Included"
+                ],
+                "available_count": 9,
+                "room_photos": [
+                    "https://example.com/azur-lodge-villa-interior-1.jpg",
+                    "https://example.com/azur-lodge-villa-fireplace.jpg",
+                    "https://example.com/azur-lodge-villa-deck-view.jpg"
+                ]
+            }
+        ],
+        "star_rating": 5,
+        "currency": "AUD",
+        "total_ratings": 320,
+        "total_rooms": 9
+    },
+    {
+        "_id": "68699b1b3bac13d6897d3d89",
+        "hotel_id": "AUS006",
+        "hotel_name": "Adina Apartment Hotel Adelaide Treasury",
+        "location": {
+            "city": "Adelaide",
+            "country": "Australia",
+            "attraction_nearby": "Victoria Square, Adelaide Central Market",
+            "latitude": -34.929837,
+            "longitude": 138.599763
+        },
+        "description": "Step back in time at the historic Adina Apartment Hotel Adelaide Treasury, housed in a beautifully restored 19th-century building. Offering spacious apartment-style accommodation in the heart of Adelaide, it's perfect for both short and long stays. Enjoy modern comforts with a touch of heritage, just moments from Victoria Square and the bustling Central Market.",
+        "hotel_photos": [
+            "https://example.com/adina-adelaide-exterior.jpg",
+            "https://example.com/adina-adelaide-lobby.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "Studio Apartment",
+                "price_per_night_aud": 210,
+                "amenities": [
+                    "Kitchenette",
+                    "Queen Bed",
+                    "Historic Charm",
+                    "Free Wi-Fi"
+                ],
+                "available_count": 40,
+                "room_photos": [
+                    "https://example.com/adina-adelaide-studio-1.jpg",
+                    "https://example.com/adina-adelaide-studio-kitchenette.jpg"
+                ]
+            },
+            {
+                "type": "One Bedroom Apartment",
+                "price_per_night_aud": 290,
+                "amenities": [
+                    "Separate Living Area",
+                    "Full Kitchen",
+                    "King Bed",
+                    "City Views"
+                ],
+                "available_count": 25,
+                "room_photos": [
+                    "https://example.com/adina-adelaide-one-bed-apt-living.jpg",
+                    "https://example.com/adina-adelaide-one-bed-apt-bedroom.jpg"
+                ]
+            }
+        ],
+        "star_rating": 4,
+        "currency": "AUD",
+        "total_ratings": 1600,
+        "total_rooms": 65
+    },
+    {
+        "_id": "68699b1b3bac13d6897d3d88",
+        "hotel_id": "THA002",
+        "hotel_name": "Phuket Graceland Resort & Spa",
+        "location": {
+            "city": "Patong Beach, Phuket",
+            "country": "Thailand",
+            "attraction_nearby": "Patong Beach, Bangla Road",
+            "latitude": 7.904886,
+            "longitude": 98.293489
+        },
+        "description": "Discover a haven of relaxation at Phuket Graceland Resort & Spa, perfectly situated near the vibrant Patong Beach. This sprawling resort offers multiple swimming pools, a bowling alley, and a luxurious spa, catering to all ages. Experience the best of Phuket, from lively nightlife to serene beachfront moments, all within easy reach.",
+        "hotel_photos": [
+            "https://i.ibb.co/bMB0T1V9/pucketgraceland.png",
+            "https://example.com/phuket-graceland-pool.jpg"
+        ],
+        "room_types": [
+            {
+                "type": "Deluxe Room",
+                "price_per_night_aud": 140,
+                "amenities": [
+                    "King/Twin Beds",
+                    "Pool View",
+                    "Balcony",
+                    "Spa Access"
+                ],
+                "available_count": 90,
+                "room_photos": [
+                    "https://example.com/phuket-graceland-deluxe-room-1.jpg",
+                    "https://example.com/phuket-graceland-deluxe-room-balcony.jpg"
+                ]
+            },
+            {
+                "type": "Pool Access Room",
+                "price_per_night_aud": 200,
+                "amenities": [
+                    "Direct Pool Access",
+                    "King Bed",
+                    "Private Terrace",
+                    "Modern Decor"
+                ],
+                "available_count": 40,
+                "room_photos": [
+                    "https://example.com/phuket-graceland-pool-access-1.jpg",
+                    "https://example.com/phuket-graceland-pool-access-terrace.jpg",
+                    "https://example.com/phuket-graceland-pool-access-bed.jpg"
+                ]
+            }
+        ],
+        "star_rating": 4,
+        "currency": "AUD",
+        "total_ratings": 3900,
+        "total_rooms": 130
+    }
+]
